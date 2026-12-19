@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25429982-a-countable-extension-of-mason-s-intersection-law-and-estaji-s-problems-on/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25429982-a-countable-extension-of-mason-s-intersection-law-and-estaji-s-problems-on/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25429982-a-countable-extension-of-mason-s-intersection-law-and-estaji-s-problems-on",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25429982-a-countable-extension-of-mason-s-intersection-law-and-estaji-s-problems-on/",
+  "slides": [],
+  "version": 2,
+  "visualizations": [],
+  "work": "estaji-problems-6-2-6-3"
+}

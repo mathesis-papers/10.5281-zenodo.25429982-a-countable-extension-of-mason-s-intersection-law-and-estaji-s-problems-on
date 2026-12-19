@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 66547,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "361dbfdc3459cd38ff005aefd5f84d2e101a08298145388aa7f63e3bc6575bd5",
+      "sha256": "361dbfdc3459cd38ff005aefd5f84d2e101a08298145388aa7f63e3bc6575bd5"
+    },
+    "source": {
+      "bytes": 5020,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "0c2b632e554d58b8797d98ada9ed1c282306186d8bafa9ab32a01262eb9abb59",
+      "sha256": "0c2b632e554d58b8797d98ada9ed1c282306186d8bafa9ab32a01262eb9abb59"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Mason's binary intersection law (1971, Chapter II, §2.6, p. 21) answers Estaji's open problems 6.2 and 6.3 (arXiv:2611.26977v1, §6, p. 10) by reducing the finite intersection to the zero sets of its generators. We construct a common multiple by a uniformly convergent series and extend the law to countable intersections of ideals in C(X). Arbitrary intersections satisfy the law exactly when every zero set is open. We also answer Problem 6.1 negatively by showing that every radical ideal of the proposed form is a z-ideal.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "f0f35bdf288d6ba2519d865c4335cea07e4537ef",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/f0f35bdf288d6ba2519d865c4335cea07e4537ef/D5/S3/Arith/PrimeIdeals/EstajiZeroSetCriterion.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 66547,
+      "sha256": "361dbfdc3459cd38ff005aefd5f84d2e101a08298145388aa7f63e3bc6575bd5",
+      "url": "/api/v1/collected-papers/estaji-problems-6-2-6-3/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T21:19:59.397326249Z",
+    "record": "estaji-problems-6-2-6-3",
+    "repository_name": "10.5281-zenodo.25429982-a-countable-extension-of-mason-s-intersection-law-and-estaji-s-problems-on",
+    "source": {
+      "bytes": 5020,
+      "sha256": "0c2b632e554d58b8797d98ada9ed1c282306186d8bafa9ab32a01262eb9abb59",
+      "url": "/api/v1/collected-papers/estaji-problems-6-2-6-3/files/source?version=2"
+    },
+    "title": "A countable extension of Mason's intersection law and Estaji's problems on z-closure",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T21:19:59.397326249Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "estaji-problems-6-2-6-3"
+  }
+}

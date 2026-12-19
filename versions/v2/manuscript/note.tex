@@ -1,0 +1,256 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A countable extension of Mason's intersection law and Estaji's problems on z-closure},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Countable intersections of ideals; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{A countable extension of Mason's intersection law\\
+and Estaji's problems on \(z\)-closure}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Mason's binary intersection law (1971, Chapter II, \S2.6, p.~21)
+answers Estaji's open problems 6.2 and 6.3
+(arXiv:2611.26977v1, \S6, p.~10) by reducing the finite intersection
+to the zero sets of its generators.
+We construct a common multiple by a uniformly convergent series and
+extend the law to countable intersections of ideals in \(C(X)\).
+Arbitrary intersections satisfy the law exactly when every zero set is open.
+We also answer Problem 6.1 negatively by showing that every radical
+ideal of the proposed form is a \(z\)-ideal.
+\end{abstract}
+
+\section{One witness for countably many ideals}
+
+Let \(X\) be any topological space and \(C(X)\) the ring of continuous
+real functions on \(X\) with pointwise operations. Write
+\(Z(f)=\{x:f(x)=0\}\) and \((f)=fC(X)\). For an ideal \(J\), possibly
+the whole ring, its common zero set and \(z\)-closure are
+\[
+ K(J)=\bigcap_{g\in J} Z(g),\qquad
+ J_z=\{h\in C(X): Z(g)\subseteq Z(h)\text{ for some }g\in J\}.
+\]
+An ideal with \(J=J_z\) is a \(z\)-ideal \cite[\S2, p.~3]{estaji}.
+
+Mason proved \((I\cap J)_z=I_z\cap J_z\) under a hypothesis he
+verified for \(C(X)\) \cite[Chapter II, \S2.2, p.~15 and \S2.6, p.~21]{mason}.
+His formulation uses the maximal ideals containing an element.
+For \(C(X)\), inclusion of these families is equivalent to inclusion
+of zero sets. Evaluation kernels give one direction. For the other,
+if \(Z(g)\subseteq Z(h)\) and a maximal ideal \(M\) contains \(g\)
+but misses \(h\), then \(1-ah\in M\) for some \(a\).
+Now \(g^2+(1-ah)^2\in M\) is nowhere zero, hence a unit, a contradiction.
+
+Aliabad, Azarpanah and Taherifar \cite[Lemma 1.3(b,c), p.~327]{aat}
+give the principal and binary formulas for commutative rings with identity.
+In \(C(X)\), multiplying two witnesses gives the binary formula directly,
+as in Mason's proof. For a sequence we use a sum of finite products.
+The cutoffs ensure that even the early terms admit division by later factors.
+
+\begin{theorem}\label{countable}
+For any sequence \(J_1,J_2,\ldots\) of ideals of \(C(X)\),
+\[
+ \left(\bigcap_{j\ge1} J_j\right)_z=\bigcap_{j\ge1}(J_j)_z .
+\]
+\end{theorem}
+
+\begin{proof}
+Inclusion from left to right follows from monotonicity of \(z\)-closure.
+Take \(h\) in the right side and choose \(u_j\in J_j\) with
+\(Z(u_j)\subseteq Z(h)\). Put \(v_j=u_j^2/(1+u_j^2)\).
+Then \(v_j\in J_j\), \(0\le v_j\le1\), and \(v_j>0\) wherever \(h\ne0\).
+For \(m\ge1\) let \(\phi_m(t)=\min\{1,\max\{0,mt-1\}\}\) for \(t\ge0\).
+Define
+\[
+ g=\sum_{m=1}^{\infty}2^{-m}\phi_m(|h|)\prod_{i=1}^m v_i .
+\]
+The series converges uniformly by the geometric bound, hence \(g\) is
+continuous. All terms vanish on \(Z(h)\). At each \(x\) with \(h(x)\ne0\)
+every term with \(m>1/|h(x)|\) is positive, so \(Z(g)=Z(h)\).
+
+Fix \(j\). In the tail \(m\ge j\), remove \(v_j\) from every product.
+The resulting series still converges uniformly by the same bound,
+so the tail belongs to \((v_j)\). Each earlier term vanishes on the
+open set \(\{|h|<1/m\}\), which contains \(Z(v_j)\). Its quotient by
+\(v_j\) off \(Z(v_j)\) therefore extends continuously by zero on
+\(Z(v_j)\). Thus the finite initial sum also belongs to \((v_j)\).
+We obtain \(g\in(v_j)\subseteq J_j\) for every \(j\), as required.
+\end{proof}
+
+\section{The zero-set criterion}
+
+\begin{corollary}\label{criterion}
+Let \(Q\) be a \(z\)-ideal and let \((f_i)_{i\in A}\) be a finite or
+countably infinite family in \(C(X)\). Put
+\(I=Q\cap\bigcap_{i\in A}(f_i)\) and \(F=\bigcup_{i\in A} Z(f_i)\).
+Then
+\[
+ I_z=\{h\in Q:F\subseteq Z(h)\},\qquad
+ I_z=Q\quad\Longleftrightarrow\quad F\subseteq K(Q).
+\]
+\end{corollary}
+
+\begin{proof}
+For a principal ideal, \((f)_z=\{h:Z(f)\subseteq Z(h)\}\), since
+\(f\) itself is a witness and all its multiples vanish on \(Z(f)\).
+Apply Theorem~\ref{countable} to \(Q\) and the principal ideals,
+padding a finite list with the whole ring. In the finite case the
+single witness for \(h\) on the right is \(h\prod_i f_i\), whose
+zero set is \(Z(h)\), with empty product \(1\).
+Intersecting the zero sets of all \(h\in Q\) gives the equivalence.
+\end{proof}
+
+\paragraph{Problems 6.2 and 6.3.}
+Estaji assumes a Tychonoff space and an \(n\)-absorbing \(z\)-ideal
+\(Q=P_1\cap\cdots\cap P_m\) with prime factors
+\cite[\S6, p.~10]{estaji}. The criterion uses just zero sets, without
+first-countability. In the given presentation one can replace \(K(Q)\)
+by \(\bigcup_j K(P_j)\) by \cite[Proposition 4.3, p.~6]{estaji}.
+Indeed, outside this union one can multiply members of the \(P_j\)
+nonzero at the point. Conversely \(Q\subseteq P_j\) for every \(j\).
+Thus if every \(K(P_j)\) is empty, equality holds exactly when
+all the generators are units.
+
+\begin{corollary}\label{arbitrary}
+The identity \((\bigcap_i J_i)_z=\bigcap_i(J_i)_z\) holds for
+arbitrary families of ideals precisely when every zero set in \(X\)
+is open. It suffices to test families of principal ideals with a
+single common choice of zero set.
+\end{corollary}
+
+\begin{proof}
+If every zero set is open and \(Z(g)\subseteq Z(h)\), extend \(h/g\)
+by zero over the clopen set \(Z(g)\). Thus every ideal is a \(z\)-ideal.
+
+Conversely, fix \(u\in C(X)\) and let \(A=\{f:Z(f)=Z(u)\}\).
+Then \(u\in\bigcap_{f\in A}(f)_z\). If the identity holds, there is a
+\(g\in\bigcap_{f\in A}(f)\) with \(Z(g)\subseteq Z(u)\).
+Since \(u\in A\), equality follows. Hence \(g^2\in A\) and
+\(g=g^2a\) for some \(a\). Now \(ga\) is the indicator of
+\(X\setminus Z(u)\), so \(Z(u)\) is open.
+\end{proof}
+
+For Tychonoff spaces this is the \(P\)-space condition
+\cite[Definition 2.4, p.~3 and Corollary 5.5, p.~9]{estaji}.
+Take \(u(t)=t\) on \([0,1]\) and \(Q=\{h:h(0)=0\}\).
+The family above contains all \(cu\) for \(c>0\), and the closure of
+its intersection misses \(u\). Replacing each \(f\) by
+\((1+|f(1)|)u\) keeps the indexed zero sets unchanged and gives
+intersection \((u)\) with closure \(Q\). Intersecting either family
+with \(Q\) changes nothing. Thus even the indexed zero sets cannot
+decide equality for unrestricted families.
+
+\section{The representation problem}
+
+For \(n\ge1\), a proper ideal is \(n\)-absorbing if whenever a product
+of \(n+1\) elements lies in it, some \(n\) of them have product in it.
+An ideal is radical if it contains each element having a positive power
+in the ideal. Equality after \(z\)-closure alone gives no absorption
+property, as the example of \((t)\) on \([0,1]\) shows
+\cite[Example 5.6, p.~9]{estaji}.
+
+\newpage
+\begin{theorem}\label{radical}
+If \(Q\) is a \(z\)-ideal and
+\(I=Q\cap(f_1)\cap\cdots\cap(f_k)\) is radical, then \(I=I_z\).
+\end{theorem}
+
+\begin{proof}
+Suppose \(k>0\), since \(k=0\) gives \(I=Q\).
+Let \(h\in I_z\). Then \(h\in Q\) and \(h=0\) on \(F\) by
+Corollary~\ref{criterion}. Set \(d=\min_i |f_i|\), so \(F=Z(d)\).
+For each \(i\), the quotient \(d^2/f_i\) extends by zero on \(Z(f_i)\)
+because its absolute value is at most \(d\).
+Thus \(h^2d^2\in I\). Radicality puts
+\(w=(h^2d^2)^{1/8}\) in \(I\). Write \(w=f_i a_i\) for every \(i\)
+and let \(B=\max_i|a_i|\). At each point outside \(F\), choose an
+index attaining the minimum. Then
+\[
+ |h|^{1/4}d^{1/4}=w\le dB,\qquad |h|\le d^3B^4 .
+\]
+The last bound also holds on \(F\). Therefore \(|h/f_i|\le d^2 B^4\)
+wherever \(f_i\ne0\), so each quotient extends continuously by zero
+on \(Z(f_i)\). This proves \(h\in I\).
+\end{proof}
+
+\begin{corollary}[Problem 6.1]\label{negative}
+No non-\(z\), \(n\)-absorbing ideal of \(C(X)\) has the finite
+representation of Theorem~\ref{radical}, even with no absorption
+hypothesis on \(Q\). A single prime ideal of \(C(\mathbb R)\)
+gives a counterexample for every \(n\ge1\).
+\end{corollary}
+
+\begin{proof}
+Every \(n\)-absorbing ideal \(J\) of \(C(X)\) is radical.
+Indeed, if some positive power of \(b\) lies in \(J\), the least
+such exponent \(r\) is at most \(n\). Otherwise apply absorption to
+\(n\) copies of \(b\) and \(b^{r-n}\) to contradict minimality.
+If \(a^m\in J\), put \(b=|a|^{1/(2n)}\). Then \(b^{4nm}=a^{2m}\in J\),
+so \(b^n=\sqrt{|a|}\in J\). Multiplying by the continuous function
+\(\operatorname{sgn}(a)\sqrt{|a|}\), zero at zeros of \(a\), gives
+\(a\in J\). Theorem~\ref{radical} now excludes the representation.
+
+On \(\mathbb R\) put \(u(x)=|x|\) and let \(v(x)=e^{-1/|x|}\)
+for \(x\ne0\), with \(v(0)=0\). No power \(u^m\), \(m\ge0\), belongs
+to \((v)\), since \(|x|^m e^{1/|x|}\) tends to infinity at zero.
+Choose an ideal \(P\) maximal among those containing \((v)\) and
+avoiding these powers, by Zorn's lemma (unions bound chains).
+It is prime, since for \(a,b\notin P\) the product
+\((P+(a))(P+(b))\subseteq P+(ab)\) contains a power of \(u\).
+Thus \(P\) is \(n\)-absorbing for every \(n\), yet \(v\in P\),
+\(u\notin P\) and \(Z(v)=Z(u)\).
+\end{proof}
+
+\begingroup\small\raggedright
+\paragraph{Formal scope.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/f0f35bdf288d6ba2519d865c4335cea07e4537ef/D5/S3/Arith/PrimeIdeals/EstajiZeroSetCriterion.lean}{EstajiZeroSetCriterion.lean},
+\texttt{mem\_zClosure\_inf\_iInf\_span\_singleton} gives membership and
+\texttt{zClosure\_inf\_iInf\_span\_singleton\_eq\_iff} gives the
+equivalence in Corollary~\ref{criterion} for all finite families,
+including the empty family.
+In \href{https://github.com/the-omega-institute/trureturing/blob/f0f35bdf288d6ba2519d865c4335cea07e4537ef/D5/S3/Arith/PrimeIdeals/EstajiProblem61Refutation.lean}{EstajiProblem61Refutation.lean},
+\texttt{real\_counterexample} supplies the prime on the real line and
+\texttt{result} rules out a universal representation at any positive
+order. Theorems~\ref{countable} and~\ref{radical}, the countable
+extension, Corollary~\ref{arbitrary} and its interval example,
+and the general radicality and nonrepresentation arguments in
+Corollary~\ref{negative} are written proofs.\par
+\endgroup
+
+\begin{thebibliography}{9}
+\bibitem{mason} G. R. Mason, \emph{On \(z\)-ideals and prime ideals},
+Ph.D. thesis, McGill University, March 1971.
+\href{https://doi.org/10.82308/37143}{doi:10.82308/37143}.
+\bibitem{aat} A. R. Aliabad, F. Azarpanah and A. Taherifar,
+\emph{Relative \(z\)-ideals in commutative rings},
+Comm. Algebra \textbf{41} (2013), 325--341.
+\href{https://doi.org/10.1080/00927872.2011.630706}{doi:10.1080/00927872.2011.630706}.
+\bibitem{estaji} Ali Akbar Estaji,
+\emph{\(n\)-absorbing ideals of rings of continuous functions I:
+minimal primes, common zero sets, and non-\(z\) ideals},
+20 November 2026. \href{https://arxiv.org/pdf/2611.26977v1}{arXiv:2611.26977v1}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
+
