@@ -5,13 +5,15 @@
 Mason's binary intersection law (1971, Chapter II, §2.6, p. 21) answers Estaji's open problems 6.2 and 6.3 (arXiv:2611.26977v1, §6, p. 10) by reducing the finite intersection to the zero sets of its generators. We construct a common multiple by a uniformly convergent series and extend the law to countable intersections of ideals in C(X). Arbitrary intersections satisfy the law exactly when every zero set is open. We also answer Problem 6.1 negatively by showing that every radical ideal of the proposed form is a z-ideal.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25429983](https://doi.org/10.5281/zenodo.25429983)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25429982](https://doi.org/10.5281/zenodo.25429982)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [estaji-problems-6-2-6-3](https://mathesis-omega-research.apps.chrono-ai.fun/papers/estaji-problems-6-2-6-3?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A countable extension of Mason's intersection law and Estaji's problems on z-closure. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/estaji-problems-6-2-6-3?version=2
+Haobo Ma, Wenlin Zhang (2026). A countable extension of Mason's intersection law and Estaji's problems on z-closure. Mathesis, version 2. https://doi.org/10.5281/zenodo.25429983
 
 ## Statement progress
 
